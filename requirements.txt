@@ -1,0 +1,2 @@
+# No Python dependencies are required for this Flutter + Docker project.
+# If you need Python packages for deployment tooling, add them below.
